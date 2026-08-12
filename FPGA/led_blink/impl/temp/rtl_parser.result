@@ -1,0 +1,18 @@
+[
+ {
+  "InstFile" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/led_blink/src/led_blink.v",
+  "InstLine" : 14,
+  "InstName" : "led_blink",
+  "ModuleFile" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/led_blink/src/led_blink.v",
+  "ModuleLine" : 14,
+  "ModuleName" : "led_blink"
+ },
+ {
+  "InstFile" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/led_blink/src/gowin_rpll/gowin_rpll.v",
+  "InstLine" : 10,
+  "InstName" : "Gowin_rPLL",
+  "ModuleFile" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/led_blink/src/gowin_rpll/gowin_rpll.v",
+  "ModuleLine" : 10,
+  "ModuleName" : "Gowin_rPLL"
+ }
+]

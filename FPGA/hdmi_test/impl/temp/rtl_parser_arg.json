@@ -1,0 +1,65 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/hdmi_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/gowin_clkdiv.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_enc.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_hdmi_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_openldi.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_pong.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_tcard.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_term.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_tmds.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_utils.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_vdma.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/src/svo_defines.vh",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/ryant/Downloads/Personal Projects/FPGA Spectrum Analyzer/FPGA/hdmi_test/impl/temp/rtl_parser.result",
+ "Top" : "hdmi_top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

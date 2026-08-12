@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="hdmi_top" T_Register="658(0)" T_Alu="111(0)" T_Lut="937(0)" T_Bsram="1(0)" T_Ssram="16(0)">
+ <SubModule name="u_pll"/>
+ <SubModule name="u_div_5"/>
+ <SubModule name="u_hdmi" Register="8" Lut="1" T_Register="658(8)" T_Alu="111(0)" T_Lut="937(1)" T_Bsram="1(0)" T_Ssram="16(0)">
+  <SubModule name="svo_tcard" Register="133" Lut="258" Bsram="1" T_Register="133(133)" T_Lut="258(258)" T_Bsram="1(1)"/>
+  <SubModule name="svo_term" Register="43" Lut="56" T_Register="43(43)" T_Lut="56(56)"/>
+  <SubModule name="svo_overlay" Lut="3" T_Register="150(0)" T_Lut="69(3)">
+   <SubModule name="svo_buf_in" Register="24" Lut="1" T_Register="72(24)" T_Lut="30(1)">
+    <SubModule name="svo_axis_pipe" Register="48" Lut="29" T_Register="48(48)" T_Lut="29(29)"/>
+   </SubModule>
+   <SubModule name="svo_buf_over" Register="2" Lut="1" T_Register="6(2)" T_Lut="7(1)">
+    <SubModule name="svo_axis_pipe" Register="4" Lut="6" T_Register="4(4)" T_Lut="6(6)"/>
+   </SubModule>
+   <SubModule name="svo_buf_out" Register="24" Lut="1" T_Register="72(24)" T_Lut="29(1)">
+    <SubModule name="svo_axis_pipe" Register="48" Lut="28" T_Register="48(48)" T_Lut="28(28)"/>
+   </SubModule>
+  </SubModule>
+  <SubModule name="svo_enc" Register="269" Alu="6" Lut="243" Ssram="7" T_Register="269(269)" T_Alu="6(6)" T_Lut="243(243)" T_Ssram="7(7)"/>
+  <SubModule name="svo_tmds_0" Register="18" Alu="35" Lut="112" Ssram="3" T_Register="18(18)" T_Alu="35(35)" T_Lut="112(112)" T_Ssram="3(3)"/>
+  <SubModule name="svo_tmds_1" Register="18" Alu="35" Lut="97" Ssram="3" T_Register="18(18)" T_Alu="35(35)" T_Lut="97(97)" T_Ssram="3(3)"/>
+  <SubModule name="svo_tmds_2" Register="19" Alu="35" Lut="101" Ssram="3" T_Register="19(19)" T_Alu="35(35)" T_Lut="101(101)" T_Ssram="3(3)"/>
+ </SubModule>
+</Module>
