@@ -131,15 +131,6 @@ Confirmed the MCP3008 + MAX4466 front end without the FPGA in the loop: 3.3 V ra
 
 Gowin EDA (synthesis, P&R, bitstream) · Icarus Verilog (simulation) · GTKWave (waveform viewer) · Python + NumPy (fixed-point golden models)
 
-## Repo layout
-FPGA-Spectrum-Analyzer/
-├── rtl/ # Synthesizable Verilog (uart, spi, cdc, video, dsp)
-├── tb/ # Icarus Verilog self-checking testbenches
-├── model/ # Python / NumPy fixed-point reference models
-├── boards/ # Tang Nano 9K Gowin project + constraints
-├── docs/ # Block diagrams, waveform screenshots
-└── README.md
-
 ---
 
 *Ryan Tao · [ryanlintao.com](https://ryanlintao.com)*
