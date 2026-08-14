@@ -28,39 +28,39 @@ Every module has a **self-checking Icarus Verilog testbench** and, where applica
 ---
 
 ## Architecture
-┌──────────────────┐
-MAX4466 mic ──▶ RC ──▶ MCP3008 SPI ADC │
-(or radar amp) └────────┬─────────┘
-│ 20 kHz sample domain
-▼
-┌──────────────────┐
-│ SPI master FSM │
-└────────┬─────────┘
-│
-┌────────▼─────────┐ gray-code
-│ Async FIFO │ dual-clock
-│ (BRAM) │ crossing
-└────────┬─────────┘
-│ 25 MHz pixel domain
-▼
-┌──────────────────┐
-│ Goertzel filter │
-│ bank (16 bins, │
-│ fixed-point Q) │
-└────────┬─────────┘
-▼
-┌──────────────────┐ ┌──────────┐
-│ Spectrum │──────────▶ HDMI │
-│ renderer │ RGB │ (TMDS) │
-└──────────────────┘ └──────────┘
-▲
-│
-┌──────────────────┐
-│ VGA timing gen │──── hsync / vsync
-└──────────────────┘
-Two clock domains — sampling (~20 kHz) and pixel (25 MHz) — bridged by a gray-code async FIFO. This is the single most important structural decision in the project; the entire "why can't you just wire it across" story is answered by that FIFO.
 
----
+```text
+Analog front end                        ~20 kHz sample domain
+┌───────────────┐   ┌────┐   ┌───────────────────┐
+│ MAX4466 mic   │──▶│ RC │──▶│ MCP3008 SPI ADC   │
+│ (or radar amp)│   └────┘   └───────────────────┘
+└───────────────┘                     │
+                                      ▼
+                          ┌───────────────────┐
+                          │ SPI master FSM    │
+                          └───────────────────┘
+                                      │
+                                      ▼  gray-code pointers
+                          ┌───────────────────────┐
+                          │ Async FIFO (BRAM)     │  dual-clock crossing
+                          │ sample clk → pixel clk│
+                          └───────────────────────┘
+                                      │
+                                      ▼  25 MHz pixel domain
+                          ┌───────────────────┐
+                          │ Goertzel filter   │
+                          │ bank (16 bins,    │
+                          │ fixed-point Q)    │
+                          └───────────────────┘
+                                      │
+                                      ▼
+┌───────────────────┐     ┌───────────────────┐     ┌───────────┐
+│ VGA timing gen    │────▶│ Spectrum renderer │────▶│ HDMI      │
+│ (hsync / vsync)   │     │ (RGB)             │     │ (TMDS)    │
+└───────────────────┘     └───────────────────┘     └───────────┘
+```
+
+Two clock domains, sampling (~20 kHz) and pixel (25 MHz), bridged by a gray-code async FIFO. This is the single most important structural decision in the project; the entire "why can't you just wire it across" story is answered by that FIFO.
 
 ## Devlog
 
